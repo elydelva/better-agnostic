@@ -5,16 +5,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/better-agnostic/better-agnostic",
+    "url": "https://github.com/elydelva/better-agnostic",
     "directory": "packages/handler"
   },
-  "keywords": [
-    "handler",
-    "better-agnostic",
-    "http",
-    "dispatch",
-    "routing"
-  ],
+  "keywords": ["handler", "better-agnostic", "http", "dispatch", "routing"],
   "publishConfig": {
     "access": "public"
   },
@@ -39,7 +33,5 @@
   "devDependencies": {
     "typescript": "^5.7.0"
   },
-  "files": [
-    "dist"
-  ]
+  "files": ["dist"]
 }

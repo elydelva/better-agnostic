@@ -5,14 +5,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/better-agnostic/better-agnostic",
+    "url": "https://github.com/elydelva/better-agnostic",
     "directory": "packages/handler-fastify"
   },
-  "keywords": [
-    "fastify",
-    "handler",
-    "better-agnostic"
-  ],
+  "keywords": ["fastify", "handler", "better-agnostic"],
   "publishConfig": {
     "access": "public"
   },
@@ -39,7 +35,5 @@
     "fastify": "^5.1.0",
     "typescript": "^5.7.0"
   },
-  "files": [
-    "dist"
-  ]
+  "files": ["dist"]
 }

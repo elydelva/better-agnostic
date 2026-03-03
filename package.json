@@ -5,7 +5,7 @@
   "description": "Shared infrastructure for better-auth-style libraries (handlers, adapters, schema, CLI)",
   "repository": {
     "type": "git",
-    "url": "https://github.com/better-agnostic/better-agnostic"
+    "url": "https://github.com/elydelva/better-agnostic"
   },
   "license": "MIT",
   "workspaces": ["packages/*", "apps/*"],

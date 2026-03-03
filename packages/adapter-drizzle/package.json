@@ -5,17 +5,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/better-agnostic/better-agnostic",
+    "url": "https://github.com/elydelva/better-agnostic",
     "directory": "packages/adapter-drizzle"
   },
-  "keywords": [
-    "drizzle",
-    "better-agnostic",
-    "adapter",
-    "postgresql",
-    "sqlite",
-    "schema"
-  ],
+  "keywords": ["drizzle", "better-agnostic", "adapter", "postgresql", "sqlite", "schema"],
   "publishConfig": {
     "access": "public"
   },
@@ -39,7 +32,5 @@
   "devDependencies": {
     "typescript": "^5.7.0"
   },
-  "files": [
-    "dist"
-  ]
+  "files": ["dist"]
 }

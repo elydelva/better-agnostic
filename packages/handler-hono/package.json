@@ -5,14 +5,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/better-agnostic/better-agnostic",
+    "url": "https://github.com/elydelva/better-agnostic",
     "directory": "packages/handler-hono"
   },
-  "keywords": [
-    "hono",
-    "handler",
-    "better-agnostic"
-  ],
+  "keywords": ["hono", "handler", "better-agnostic"],
   "publishConfig": {
     "access": "public"
   },
@@ -39,7 +35,5 @@
     "hono": "^4.6.0",
     "typescript": "^5.7.0"
   },
-  "files": [
-    "dist"
-  ]
+  "files": ["dist"]
 }

@@ -5,16 +5,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/better-agnostic/better-agnostic",
+    "url": "https://github.com/elydelva/better-agnostic",
     "directory": "packages/cli"
   },
-  "keywords": [
-    "cli",
-    "better-agnostic",
-    "schema",
-    "generate",
-    "migrate"
-  ],
+  "keywords": ["cli", "better-agnostic", "schema", "generate", "migrate"],
   "publishConfig": {
     "access": "public"
   },
@@ -41,7 +35,5 @@
     "@types/node": "^22.0.0",
     "typescript": "^5.7.0"
   },
-  "files": [
-    "dist"
-  ]
+  "files": ["dist"]
 }
