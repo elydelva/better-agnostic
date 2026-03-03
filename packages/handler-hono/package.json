@@ -1,6 +1,6 @@
 {
   "name": "@better-agnostic/handler-hono",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Hono handler for better-agnostic libraries",
   "license": "MIT",
   "repository": {
@@ -8,7 +8,11 @@
     "url": "https://github.com/elydelva/better-agnostic",
     "directory": "packages/handler-hono"
   },
-  "keywords": ["hono", "handler", "better-agnostic"],
+  "keywords": [
+    "hono",
+    "handler",
+    "better-agnostic"
+  ],
   "publishConfig": {
     "access": "public"
   },
@@ -26,7 +30,7 @@
     "build": "tsc"
   },
   "dependencies": {
-    "@better-agnostic/handler": "workspace:*"
+    "@better-agnostic/handler": "^0.0.3"
   },
   "peerDependencies": {
     "hono": ">=4.0.0"
@@ -35,5 +39,7 @@
     "hono": "^4.6.0",
     "typescript": "^5.7.0"
   },
-  "files": ["dist"]
+  "files": [
+    "dist"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "@better-agnostic/errors",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Base error classes and utilities for better-agnostic libraries",
   "license": "MIT",
   "repository": {
@@ -8,7 +8,12 @@
     "url": "https://github.com/elydelva/better-agnostic",
     "directory": "packages/errors"
   },
-  "keywords": ["errors", "better-agnostic", "validation", "rate-limit"],
+  "keywords": [
+    "errors",
+    "better-agnostic",
+    "validation",
+    "rate-limit"
+  ],
   "publishConfig": {
     "access": "public"
   },
@@ -28,5 +33,7 @@
   "devDependencies": {
     "typescript": "^5.7.0"
   },
-  "files": ["dist"]
+  "files": [
+    "dist"
+  ]
 }

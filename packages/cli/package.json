@@ -1,6 +1,6 @@
 {
   "name": "@better-agnostic/cli",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Config discovery, schema generation, and CLI factory for better-agnostic libraries",
   "license": "MIT",
   "repository": {
@@ -8,7 +8,13 @@
     "url": "https://github.com/elydelva/better-agnostic",
     "directory": "packages/cli"
   },
-  "keywords": ["cli", "better-agnostic", "schema", "generate", "migrate"],
+  "keywords": [
+    "cli",
+    "better-agnostic",
+    "schema",
+    "generate",
+    "migrate"
+  ],
   "publishConfig": {
     "access": "public"
   },
@@ -26,8 +32,8 @@
     "build": "tsc"
   },
   "dependencies": {
-    "@better-agnostic/schema": "workspace:*",
-    "@better-agnostic/adapter-drizzle": "workspace:*",
+    "@better-agnostic/schema": "^0.0.3",
+    "@better-agnostic/adapter-drizzle": "^0.0.3",
     "cac": "^6.7.14"
   },
   "devDependencies": {
@@ -35,5 +41,7 @@
     "@types/node": "^22.0.0",
     "typescript": "^5.7.0"
   },
-  "files": ["dist"]
+  "files": [
+    "dist"
+  ]
 }

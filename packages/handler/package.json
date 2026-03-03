@@ -1,6 +1,6 @@
 {
   "name": "@better-agnostic/handler",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Core HTTP dispatch, routing, and utilities for better-agnostic handlers",
   "license": "MIT",
   "repository": {
@@ -8,7 +8,13 @@
     "url": "https://github.com/elydelva/better-agnostic",
     "directory": "packages/handler"
   },
-  "keywords": ["handler", "better-agnostic", "http", "dispatch", "routing"],
+  "keywords": [
+    "handler",
+    "better-agnostic",
+    "http",
+    "dispatch",
+    "routing"
+  ],
   "publishConfig": {
     "access": "public"
   },
@@ -26,12 +32,14 @@
     "build": "tsc"
   },
   "dependencies": {
-    "@better-agnostic/errors": "workspace:*",
-    "@better-agnostic/schema": "workspace:*",
+    "@better-agnostic/errors": "^0.0.3",
+    "@better-agnostic/schema": "^0.0.3",
     "zod": "^4.3.6"
   },
   "devDependencies": {
     "typescript": "^5.7.0"
   },
-  "files": ["dist"]
+  "files": [
+    "dist"
+  ]
 }

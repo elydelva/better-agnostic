@@ -1,6 +1,6 @@
 {
   "name": "@better-agnostic/adapter-drizzle",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Schema-to-Drizzle translator for PostgreSQL and SQLite",
   "license": "MIT",
   "repository": {
@@ -8,7 +8,14 @@
     "url": "https://github.com/elydelva/better-agnostic",
     "directory": "packages/adapter-drizzle"
   },
-  "keywords": ["drizzle", "better-agnostic", "adapter", "postgresql", "sqlite", "schema"],
+  "keywords": [
+    "drizzle",
+    "better-agnostic",
+    "adapter",
+    "postgresql",
+    "sqlite",
+    "schema"
+  ],
   "publishConfig": {
     "access": "public"
   },
@@ -26,11 +33,13 @@
     "build": "tsc"
   },
   "dependencies": {
-    "@better-agnostic/schema": "workspace:*",
+    "@better-agnostic/schema": "^0.0.3",
     "drizzle-orm": "^0.45.1"
   },
   "devDependencies": {
     "typescript": "^5.7.0"
   },
-  "files": ["dist"]
+  "files": [
+    "dist"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "@better-agnostic/handler-fastify",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Fastify handler for better-agnostic libraries",
   "license": "MIT",
   "repository": {
@@ -8,7 +8,11 @@
     "url": "https://github.com/elydelva/better-agnostic",
     "directory": "packages/handler-fastify"
   },
-  "keywords": ["fastify", "handler", "better-agnostic"],
+  "keywords": [
+    "fastify",
+    "handler",
+    "better-agnostic"
+  ],
   "publishConfig": {
     "access": "public"
   },
@@ -26,7 +30,7 @@
     "build": "tsc"
   },
   "dependencies": {
-    "@better-agnostic/handler": "workspace:*"
+    "@better-agnostic/handler": "^0.0.3"
   },
   "peerDependencies": {
     "fastify": ">=4.0.0"
@@ -35,5 +39,7 @@
     "fastify": "^5.1.0",
     "typescript": "^5.7.0"
   },
-  "files": ["dist"]
+  "files": [
+    "dist"
+  ]
 }

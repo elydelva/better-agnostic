@@ -1,6 +1,6 @@
 {
   "name": "@better-agnostic/client",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Base client factory with plugin support for better-agnostic libraries",
   "license": "MIT",
   "repository": {
@@ -8,7 +8,12 @@
     "url": "https://github.com/elydelva/better-agnostic",
     "directory": "packages/client"
   },
-  "keywords": ["client", "better-agnostic", "fetch", "plugin"],
+  "keywords": [
+    "client",
+    "better-agnostic",
+    "fetch",
+    "plugin"
+  ],
   "publishConfig": {
     "access": "public"
   },
@@ -31,5 +36,7 @@
   "devDependencies": {
     "typescript": "^5.7.0"
   },
-  "files": ["dist"]
+  "files": [
+    "dist"
+  ]
 }

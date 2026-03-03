@@ -1,6 +1,6 @@
 {
   "name": "@better-agnostic/adapter",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Adapter helpers and chain utilities for better-agnostic libraries",
   "license": "MIT",
   "repository": {
@@ -8,7 +8,12 @@
     "url": "https://github.com/elydelva/better-agnostic",
     "directory": "packages/adapter"
   },
-  "keywords": ["adapter", "better-agnostic", "helpers", "chain"],
+  "keywords": [
+    "adapter",
+    "better-agnostic",
+    "helpers",
+    "chain"
+  ],
   "publishConfig": {
     "access": "public"
   },
@@ -28,5 +33,7 @@
   "devDependencies": {
     "typescript": "^5.7.0"
   },
-  "files": ["dist"]
+  "files": [
+    "dist"
+  ]
 }
