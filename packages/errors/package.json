@@ -1,0 +1,39 @@
+{
+  "name": "@better-agnostic/errors",
+  "version": "0.0.2",
+  "description": "Base error classes and utilities for better-agnostic libraries",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/better-agnostic/better-agnostic",
+    "directory": "packages/errors"
+  },
+  "keywords": [
+    "errors",
+    "better-agnostic",
+    "validation",
+    "rate-limit"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "files": [
+    "dist"
+  ]
+}

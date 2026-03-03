@@ -1,0 +1,47 @@
+{
+  "name": "@better-agnostic/cli",
+  "version": "0.0.2",
+  "description": "Config discovery, schema generation, and CLI factory for better-agnostic libraries",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/better-agnostic/better-agnostic",
+    "directory": "packages/cli"
+  },
+  "keywords": [
+    "cli",
+    "better-agnostic",
+    "schema",
+    "generate",
+    "migrate"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@better-agnostic/schema": "workspace:*",
+    "@better-agnostic/adapter-drizzle": "workspace:*",
+    "cac": "^6.7.14"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "files": [
+    "dist"
+  ]
+}
